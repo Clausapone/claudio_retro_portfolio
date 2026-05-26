@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #12024a;
+  --color-foreground: #e8e0ff;
+
+  --color-indigo-950: #12024a;
+  --color-indigo-900: #1a0a3d;
+  --color-indigo-800: #0d0a2e;
+  --color-card: #100d38;
+
+  --color-cyan:   #00f0ff;
+  --color-pink:   #ff2d78;
+  --color-yellow: #ffd700;
+  --color-purple-light: #c4b5fd;
+
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", "Fira Code", monospace;
+  --font-pixel: var(--font-press-start), "Press Start 2P", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #12024a;
+  color: #e8e0ff;
+  font-family: var(--font-mono);
+  overflow-x: hidden;
+}
+
+/* Dotted grid background */
+.bg-dot-grid {
+  background-image: radial-gradient(circle, rgba(100, 80, 200, 0.35) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Pixel art crisp rendering */
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Wavy underline */
+.wavy-underline {
+  text-decoration: underline wavy;
+  text-underline-offset: 4px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0d0a2e; }
+::-webkit-scrollbar-thumb { background: #3a2a7a; border-radius: 3px; }
